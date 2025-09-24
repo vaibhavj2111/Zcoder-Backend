@@ -79,7 +79,7 @@ We welcome contributions from the community! To contribute to Zcoder, please fol
 
 ## Contact
 
-If you have any questions, suggestions, or feedback, feel free to contact us at vaibhavjangid2111@gmail.com.
+If you have any questions, suggestions, or feedback, feel free to contact us at v.jangid@iitg.ac.in.
 Thank you for using Zcoder! Happy coding!
 
 ---
